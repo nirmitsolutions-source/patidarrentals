@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patidar Rentals - Event Comfort Solutions</title>
+    <!-- Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Applying Fonts */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6, .font-poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+        /* Simple scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c00; /* Red color */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a00; /* Darker red */
+        }
+        
+        /* Fade-in on Scroll Animation */
+        .scroll-fade {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .scroll-fade.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+    <!-- Header / Navigation --><header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-center items-center">
+            <!-- Logo --><a href="#" class="text-3xl font-bold font-poppins">
+                <!-- Replaced text with image --><img src="https://i.ibb.co/qYLv5LLz/photo-2025-11-03-17-46-53.jpg" alt="Patidar Rentals Logo" class="h-12 w-auto" onerror="this.onerror=null;this.src='https://placehold.co/200x50/ef4444/white?text=Patidar+Rentals';">
+            </a>
+            
+            <!-- Mobile Menu Button (REMOVED) --><!-- Desktop Navigation (REMOVED) --></nav>
+        
+        <!-- Mobile Menu (REMOVED) --></header>
+
+    <main>
+        <!-- Hero Section --><section id="home" class="relative h-[90vh] min-h-[600px] flex items-center justify-center text-center text-white" 
+                 style="background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7));">
+            <div class="z-10 p-6 max-w-3xl">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 leading-tight">
+                    Keep Your Guests Comfortable,
+                    <span class="text-red-500">Whatever the Weather</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8">
+                    Premium tent coolers, mist fans, and patio heaters for marriages, parties, and all your special events.
+                </p>
+                <a href="#contact" class="bg-red-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-red-700 transition duration-300 shadow-xl transform hover:scale-105 animate-pulse">
+                    Book Your Rentals Today
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section --><section id="services" class="py-20 bg-gray-50 scroll-fade"> <!-- Changed bg-gray-100 to bg-gray-50 --><div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-3">Our Rental Products</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">We provide high-quality comfort solutions to make your event perfect.</p>
+                    <!-- "Calculate Price" Button Added -->
+                    <button id="openCalculatorBtn" class="mt-6 bg-red-600 text-white px-6 py-3 rounded-full text-lg font-semibold hover:bg-red-700 transition duration-300 shadow-lg transform hover:scale-105">
+                        Calculate Price
+                    </button>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Service Card: Pyramid Heaters (UPDATED) --><div class="bg-white p-8 rounded-lg shadow-lg text-center transform hover:-translate-y-2 hover:shadow-xl transition-all duration-300 group">
+                        <!-- Image --><img src="https://i.ibb.co/5WnMnccD/photo-2025-11-03-16-40-43.jpg" alt="Pyramid Heater" class="w-full h-40 object-contain rounded-lg mx-auto mb-6" onerror="this.onerror=null;this.src='https://placehold.co/600x400/ef4444/white?text=Pyramid+Heater';">
+                        
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Pyramid Heaters</h3>
+                        <p class="text-gray-600 mb-4">Both functional and stylish. These flame tower heaters add a touch of elegance and warmth to your event's ambiance.</p>
+                        
+                        <!-- Pricing --><div class="text-left bg-gray-50 p-4 rounded-lg border border-gray-200">
+                            <h4 class="text-sm font-semibold text-gray-800 mb-2 text-center">Bulk Pricing (per unit):</h4>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li class="flex justify-between"><span>Upto 4 units:</span> <span class="font-bold text-red-600">₹2500</span></li>
+                                <li class="flex justify-between"><span>5 to 8 units:</span> <span class="font-bold text-red-600">₹2400</span></li>
+                                <li class="flex justify-between"><span>9 to 12 units:</span> <span class="font-bold text-red-600">₹2300</span></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Key Terms and Conditions --><div class="text-left bg-gray-50 p-4 rounded-lg border border-gray-200 mt-4">
+                            <h4 class="text-sm font-semibold text-gray-800 mb-2 text-center">Key Terms & Conditions:</h4>
+                            <ul class="text-xs text-gray-600 space-y-1 list-disc list-inside">
+                                <li>Operating hours are limited to 6 hours per day.</li>
+                                <li>Price includes fuel, transportation, and operator charges.</li>
+                                <li>Advance payment is required prior to commencement.</li>
+                                <li>Any damage/loss caused by client’s personnel shall be borne by the client.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Service Card: Fire Pit (Table Top) (NEWLY ADDED) --><div class="bg-white p-8 rounded-lg shadow-lg text-center transform hover:-translate-y-2 hover:shadow-xl transition-all duration-300 group">
+                        <!-- Image --><img src="https://i.ibb.co/7JwWX5zQ/photo-2025-11-03-16-41-50.jpg" alt="Fire Pit Table Top" class="w-full h-40 object-contain rounded-lg mx-auto mb-6" onerror="this.onerror=null;this.src='https://placehold.co/600x400/ef4444/white?text=Fire+Pit';">
+                        
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Fire Pit (Table Top)</h3>
+                        <p class="text-gray-600 mb-4">A modern and safe way to add warmth and ambiance to your table settings. Perfect for intimate conversations.</p>
+                        
+                        <!-- Pricing --><div class="text-left bg-gray-50 p-4 rounded-lg border border-gray-200">
+                            <h4 class="text-sm font-semibold text-gray-800 mb-2 text-center">Bulk Pricing (per unit):</h4>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li class="flex justify-between"><span>Upto 4 units:</span> <span class="font-bold text-red-600">₹2500</span></li>
+                                <li class="flex justify-between"><span>5 to 8 units:</span> <span class="font-bold text-red-600">₹2400</span></li>
+                                <li class="flex justify-between"><span>9 to 12 units:</span> <span class="font-bold text-red-600">₹2300</span></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Key Terms and Conditions --><div class="text-left bg-gray-50 p-4 rounded-lg border border-gray-200 mt-4">
+                            <h4 class="text-sm font-semibold text-gray-800 mb-2 text-center">Key Terms & Conditions:</h4>
+                            <ul class="text-xs text-gray-600 space-y-1 list-disc list-inside">
+                                <li>Operating hours are limited to 6 hours per day.</li>
+                                <li>Price includes fuel, transportation, and operator charges.</li>
+                                <li>Advance payment is required prior to commencement.</li>
+                                <li>Any damage/loss caused by client’s personnel shall be borne by the client.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Service Card: Patio Heaters (NEWLY ADDED) --><div class="bg-white p-8 rounded-lg shadow-lg text-center transform hover:-translate-y-2 hover:shadow-xl transition-all duration-300 group">
+                        <!-- Image --><img src="https://i.ibb.co/2011kdWZ/photo-2025-11-03-16-43-16.jpg" alt="Patio Heater" class="w-full h-40 object-contain rounded-lg mx-auto mb-6" onerror="this.onerror=null;this.src='https://placehold.co/600x400/ef4444/white?text=Patio+Heater';">
+                        
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Patio Heaters</h3>
+                        <p class="text-gray-600 mb-4">Ideal for chilly evenings. Our standard "mushroom" patio heaters provide reliable warmth for any outdoor gathering.</p>
+                        
+                        <!-- Pricing --><div class="text-left bg-gray-50 p-4 rounded-lg border border-gray-200">
+                            <h4 class="text-sm font-semibold text-gray-800 mb-2 text-center">Bulk Pricing (per unit):</h4>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li class="flex justify-between"><span>Upto 4 units:</span> <span class="font-bold text-red-600">₹1800</span></li>
+                                <li class="flex justify-between"><span>5 to 8 units:</span> <span class="font-bold text-red-600">₹1700</span></li>
+                                <li class="flex justify-between"><span>9 to 12 units:</span> <span class="font-bold text-red-600">₹1600</span></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Key Terms and Conditions --><div class="text-left bg-gray-50 p-4 rounded-lg border border-gray-200 mt-4">
+                            <h4 class="text-sm font-semibold text-gray-800 mb-2 text-center">Key Terms & Conditions:</h4>
+                            <ul class="text-xs text-gray-600 space-y-1 list-disc list-inside">
+                                <li>Operating hours are limited to 6 hours per day.</li>
+                                <li>Price includes fuel, transportation, and operator charges.</li>
+                                <li>Advance payment is required prior to commencement.</li>
+                                <li>Any damage/loss caused by client’s personnel shall be borne by the client.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service Card: Tent Cooler --><div class="bg-white p-8 rounded-lg shadow-lg text-center transform hover:-translate-y-2 hover:shadow-xl transition-all duration-300 group hidden">
+                        <!-- SVG Icon: Cooler/Fan --><div class="w-20 h-20 bg-red-50 text-red-600 rounded-full flex items-center justify-center mx-auto mb-6 transition duration-300 group-hover:bg-red-600 group-hover:text-white">
+                            <svg class="w-10 h-10" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Tent Coolers</h3>
+                        <p class="text-gray-600">Powerful and efficient coolers designed for large tents and outdoor spaces. Keep your guests cool and comfortable.</p>
+                    </div>
+
+                    <!-- Service Card: Mist Fans --><div class="bg-white p-8 rounded-lg shadow-lg text-center transform hover:-translate-y-2 hover:shadow-xl transition-all duration-300 group hidden">
+                        <!-- SVG Icon: Mist --><div class="w-20 h-20 bg-red-50 text-red-600 rounded-full flex items-center justify-center mx-auto mb-6 transition duration-300 group-hover:bg-red-600 group-hover:text-white">
+                            <svg class="w-10 h-10" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.758A3.75 3.75 0 0013.5 4.5v.75m-10.5 5.25v.75m10.5-6v.75m-10.5 5.25v.75m10.5-6v.75m-10.5 5.25v.75m10.5-6v.75" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Mist Fans</h3>
+                        <p class="text-gray-600">Perfect for patios and semi-open areas, our mist fans provide a fine, cooling mist without getting anyone wet.</p>
+                    </div>
+                    
+                    <!-- Service Card: Patio Heaters (REMOVED FROM HERE) --></div>
+            </div>
+        </section>
+        
+        <!-- Key Benefits Section (NEWLY ADDED) --><section id="benefits" class="py-20 bg-white scroll-fade">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-3">Key Benefits of Our Service</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">Why our rentals stand out from the rest.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Benefit 1: High Heating Efficiency --><div class="bg-gray-50 p-6 rounded-lg text-center group border border-gray-200">
+                        <div class="w-20 h-20 bg-red-50 text-red-600 rounded-full flex items-center justify-center mx-auto mb-6 transition duration-300 group-hover:bg-red-600 group-hover:text-white">
+                            <!-- Icon: Flame --><svg class="w-10 h-10" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.25 8.25 0 0112 21M15.362 5.214A8.25 8.25 0 001.5 15.362m13.862-10.148L1.5 15.362m12.086-12.086L3.362 17.638M17.638 3.362l-10.148 13.862" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">High Heating Efficiency</h3>
+                        <p class="text-gray-600">Powerful flame ensures maximum area coverage, providing effective warmth for large gatherings.</p>
+                    </div>
+                    
+                    <!-- Benefit 2: Clean and Silent Operation --><div class="bg-gray-50 p-6 rounded-lg text-center group border border-gray-200">
+                        <div class="w-20 h-20 bg-red-50 text-red-600 rounded-full flex items-center justify-center mx-auto mb-6 transition duration-300 group-hover:bg-red-600 group-hover:text-white">
+                            <!-- Icon: Wind (for no smoke) --><svg class="w-10 h-10" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.758A3.75 3.75 0 0013.5 4.5v.75m-10.5 5.25v.75m10.5-6v.75m-10.5 5.25v.75m10.5-6v.75m-10.5 5.25v.75m10.5-6v.75" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Clean & Silent Operation</h3>
+                        <p class="text-gray-600">Operates entirely on gas, producing no noise or smoke for a comfortable environment.</p>
+                    </div>
+
+                    <!-- Benefit 3: Safe and Heat-Proof Design --><div class="bg-gray-50 p-6 rounded-lg text-center group border border-gray-200">
+                        <div class="w-20 h-20 bg-red-50 text-red-600 rounded-full flex items-center justify-center mx-auto mb-6 transition duration-300 group-hover:bg-red-600 group-hover:text-white">
+                            <!-- Icon: Shield --><svg class="w-10 h-10" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.75c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.602-3.75c-.39-1.179-1.01-2.24-1.794-3.099A11.968 11.968 0 0012 2.764c-1.229 0-2.428.28-3.536.82z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Safe & Heat-Proof</h3>
+                        <p class="text-gray-600">Built with a heat-resistant body that remains cool to the touch, eliminating the risk of burns.</p>
+                    </div>
+                    
+                    <!-- Benefit 4: On-Site Operator Support --><div class="bg-gray-50 p-6 rounded-lg text-center group border border-gray-200">
+                        <div class="w-20 h-20 bg-red-50 text-red-600 rounded-full flex items-center justify-center mx-auto mb-6 transition duration-300 group-hover:bg-red-600 group-hover:text-white">
+                            <!-- Icon: User --><svg class="w-10 h-10" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A1.125 1.125 0 0118.374 21H5.626a1.125 1.125 0 01-1.125-.882z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">On-Site Operator</h3>
+                        <p class="text-gray-600">A trained operator is available to handle setup, adjustments, and any technical issues.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section --><section id="about" class="py-20 bg-white scroll-fade">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="w-full"> <!-- Updated from md:w-1/2 --><h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Why Choose Patidar Rentals?</h2>
+                        <p class="text-lg text-gray-600 mb-6">
+                            For years, Patidar Rentals has been a trusted partner for marriages, corporate events, and private parties. We understand that your special day deserves perfection, and our mission is to provide reliable, clean, and high-performance comfort solutions.
+                        </p>
+                        <ul class="space-y-6"> <!-- Changed space-y-4 to space-y-6 --><!-- Point 1: Proven Experience --><li class="flex items-start">
+                                <span class="text-red-600 mr-4 mt-1 flex-shrink-0"> <!-- Changed mr-3 to mr-4 --><svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"> <!-- New Icon: Star --><path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.31h5.513c.491 0 .702.657.337.95l-4.267 3.155a.563.563 0 00-.162.618l1.71 4.903a.563.563 0 01-.84.603l-4.27-3.155a.563.563 0 00-.652 0l-4.27 3.155a.563.563 0 01-.84-.603l1.71-4.903a.563.563 0 00-.162-.618L.693 9.87c-.365-.293-.154-.95.337-.95h5.513a.563.563 0 00.475-.31l2.125-5.11z" />
+                                    </svg>
+                                </span>
+                                <span class="text-gray-700"><strong>Proven Experience:</strong> We have successfully covered 500+ events, from intimate gatherings to large-scale weddings.</span>
+                            </li>
+                            <!-- Point 2: Pristine Condition --><li class="flex items-start">
+                                <span class="text-red-600 mr-4 mt-1 flex-shrink-0"> <!-- Changed mr-3 to mr-4 --><svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"> <!-- New Icon: Sparkles --><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM18 12l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 18l-1.035.259a3.375 3.375 0 00-2.456 2.456L18 21.75l-.259-1.035a3.375 3.375 0 00-2.456-2.456L14.25 18l1.035-.259a3.375 3.375 0 002.456-2.456L18 12z" />
+                                    </svg>
+                                </span>
+                                <span class="text-gray-700"><strong>Pristine Condition:</strong> All equipment is meticulously cleaned and tested before every event.</span>
+                            </li>
+                            <!-- Point 3: On-Time Delivery (NEWLY ADDED) --><li class="flex items-start">
+                                <span class="text-red-600 mr-4 mt-1 flex-shrink-0">
+                                    <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"> <!-- New Icon: Clock --><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                    </svg>
+                                </span>
+                                <span class="text-gray-700"><strong>On-Time Delivery:</strong> We are reliable and punctual, guaranteeing your equipment is set up well before your guests arrive.</span>
+                            </li>
+                            <!-- Point 4: Professional Service --><li class="flex items-start">
+                                <span class="text-red-600 mr-4 mt-1 flex-shrink-0"> <!-- Changed mr-3 to mr-4 --><svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"> <!-- New Icon: User Group --><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.003c0 1.113.285 2.16.786 3.07M15 19.128v.003c1.113 0 2.16-.285 3.07-.786M15 19.128v.003c-1.113 0-2.16.285-3.07.786m0-4.639c.596.91.786 1.957.786 3.07M12 9a3 3 0 100-6 3 3 0 000 6zM12 9c0 1.113.285 2.16.786 3.07M12 9v.003c-1.113 0-2.16.285-3.07.786M12 9v.003c1.113 0 2.16-.285 3.07.786M12 9v.003c0-1.113-.285-2.16-.786-3.07M6 12a3 3 0 100-6 3 3 0 000 6zM6 12c0 1.113.285 2.16.786 3.07M6 12v.003c-1.113 0-2.16.285-3.07.786M6 12v.003c1.113 0 2.16-.285 3.07.786M6 12v.003c0-1.113-.285-2.16-.786-3.07M6 12a3 3 0 100-6 3 3 0 000 6z" />
+                                    </svg>
+                                </span>
+                                <span class="text-gray-700"><strong>Professional Service:</strong> From booking to setup, our friendly and experienced team is here to support you.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- Removed image div --></div>
+            </div>
+        </section>
+
+        <!-- Gallery Section --><section id="gallery" class="py-20 bg-gray-50 scroll-fade">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-3">Events We've Comforted</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">See our equipment in action at real events.</p>
+                </div>
+                <!-- Gallery grid removed and replaced with a single image --><div class="flex justify-center">
+                    <img src="https://i.ibb.co/j9wpTZ8Z/photo-2025-11-03-17-35-46.jpg" alt="Patidar Rentals Event Setup" class="rounded-lg shadow-xl w-full max-w-4xl" onerror="this.onerror=null;this.src='https://placehold.co/1200x800/555/eee?text=Event+Photo';">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section --><section id="contact" class="py-20 bg-white scroll-fade">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-3">Get in Touch</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">Ready to book or have a question? Contact us!</p>
+                </div>
+                
+                <div class="flex justify-center"> <!-- Modified to center the card --><!-- Contact Form (REMOVED) --><!-- Contact Info --><!-- Made card wider on medium screens for better centering --><div class="w-full md:w-2/3 lg:w-1/2"> 
+                        <div class="bg-red-600 text-white p-8 rounded-lg shadow-xl h-full">
+                            <h3 class="text-2xl font-bold mb-6 text-center">Contact Information</h3>
+                            <div class="space-y-6">
+                                <div class="flex items-start">
+                                    <svg class="w-6 h-6 mr-4 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+                                    <div>
+                                        <h4 class="font-semibold">Address</h4>
+                                        <!-- UPDATED ADDRESS --><p>21, shanti vihar colony near bengali square kanadia road indore</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <svg class="w-6 h-6 mr-4 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.211-.99-.55-1.33l-2.96-2.96c-.34-.34-.814-.42-1.24-.211l-2.223.93c-.427.179-.901.14-1.292-.106l-4.42-4.42a1.875 1.875 0 01-.106-1.292l.93-2.223c.21-.427.129-.9-.21-1.24l-2.96-2.96A2.25 2.25 0 006.75 2.25H5.25A2.25 2.25 0 003 4.5v2.25z" /></svg>
+                                    <div>
+                                        <h4 class="font-semibold">Call Us</h4>
+                                        <!-- UPDATED PHONE --><p>+91 8819052190</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <svg class="w-6 h-6 mr-4 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+                                    <div>
+                                        <h4 class="font-semibold">Email Us</h4>
+                                        <!-- UPDATED EMAIL --><p>patidarrentals@gmail.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer --><footer class="bg-black text-gray-300 py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-center md:text-left mb-4 md:mb-0">
+                    <a href="#" class="text-2xl font-bold font-poppins flex justify-center md:justify-start"> <!-- Added flex for centering --><!-- Replaced text with image --><img src="https://i.ibb.co/qYLv5LLz/photo-2025-11-03-17-46-53.jpg" alt="Patidar Rentals Logo" class="h-12 w-auto" onerror="this.onerror=null;this.src='https://placehold.co/200x50/ef4444/white?text=Patidar+Rentals';">
+                    </a>
+                    <p class="mt-2 text-gray-400">Your partner for perfect events.</p>
+                </div>
+                <!-- Footer Links --><div class="flex space-x-6 mb-4 md:mb-0 hidden">
+                    <a href="#services" class="hover:text-red-600 transition duration-300">Services</a>
+                    <p class="mt-2 text-gray-400">Your partner for perfect events.</p>
+                </div>
+                <!-- Footer Links (REMOVED) --><!-- Social Media Icons (Placeholders) --><div class="flex space-x-5">
+                    <a href="#" title="Facebook" class="text-gray-400 hover:text-white transition duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="#" title="Instagram" class="text-gray-400 hover:text-white transition duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2.5a.75.75 0 01.75.75v.75A.75.75 0 0112.315 4.5h-.03a.75.75 0 01-.75-.75V3.25a.75.75 0 01.75-.75h.03zM8.01 4.5a.75.75 0 01.75-.75h.75a.75.75 0 01.75.75v.75a.75.75 0 01-.75.75h-.75A.75.75 0 018.01 4.5v-.03zM16.02 4.5a.75.75 0 01.75-.75h.75a.75.75 0 01.75.75v.75a.75.75 0 01-.75.75h-.75a.75.75 0 01-.75-.75V4.5zM12 6.818c-3.037 0-5.5 2.463-5.5 5.5s2.463 5.5 5.5 5.5 5.5-2.463 5.5-5.5-2.463-5.5-5.5-5.5zM12 16a4 4 0 100-8 4 4 0 000 8zM2.5 9.75A.75.75 0 013.25 9h.75a.75.75 0 01.75.75v.03a.75.75 0 01-.75.75h-.75A.75.75 0 012.5 9.75v-.03zM2.5 14.25a.75.75 0 01.75-.75h.75a.75.75 0 01.75.75v.03a.75.75 0 01-.75.75h-.75a.75.75 0 01-.75-.75v-.03zM20 9.75a.75.75 0 01.75-.75h.75a.75.75 0 01.75.75v.03a.75.75 0 01-.75.75h-.75a.75.75 0 01-.75-.75v-.03zM20 14.25a.75.75 0 01.75-.75h.75a.75.75 0 01.75.75v.03a.75.75 0 01-.75.75h-.75a.75.75 0 01-.75-.75v-.03zM4.5 7.5a.75.75 0 01.75.75v.75a.75.75 0 01-.75.75h-.03a.75.75 0 01-.75-.75V8.25a.75.75 0 01.75-.75h.03zM4.5 16.5a.75.75 0 01.75.75v.75a.75.75 0 01-.75.75h-.03a.75.75 0 01-.75-.75v-.75a.75.75 0 01.75-.75h.03zM18.75 7.5a.75.75 0 01.75.75v.75a.75.75 0 01-.75.75h-.03a.75.75 0 01-.75-.75V8.25a.75.75 0 01.75-.75h.03zM18.75 16.5a.75.75 0 01.75.75v.75a.75.75 0 01-.75.75h-.03a.75.75 0 01-.75-.75v-.75a.75.75 0 01.75-.75h.03z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="#" title="WhatsApp" class="text-gray-400 hover:text-white transition duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M16.63 13.633a.874.874 0 00-1.226 0l-.13.13c-.324.324-.887.465-1.37.142a6.83 6.83 0 01-3.348-3.348c-.323-.483-.182-1.046.142-1.37l.13-.13a.874.874 0 000-1.226l-1.1-1.1a.874.874 0 00-1.226 0l-.228.228c-1.103 1.103-.5 3.007 1.519 5.027 2.019 2.019 3.924 2.622 5.027 1.519l.228-.228a.874.874 0 000-1.226l-1.1-1.1z" /><path fill-rule="evenodd" d="M12 1.5a10.5 10.5 0 100 21 10.5 10.5 0 000-21zM2.25 12c0 5.372 4.378 9.75 9.75 9.75s9.75-4.378 9.75-9.75S17.372 2.25 12 2.25 2.25 6.628 2.25 12z" clip-rule="evenodd" /></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="text-center text-gray-500 border-t border-gray-700 pt-6 mt-6">
+                &copy; <span id="current-year"></span> Patidar Rentals. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Price Calculator Modal -->
+    <div id="priceCalculatorModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 backdrop-blur-sm hidden">
+        <div class="bg-white p-8 rounded-lg shadow-2xl w-full max-w-md m-4">
+            <!-- Modal Header -->
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold font-poppins text-gray-900">Price Calculator</h3>
+                <button id="closeCalculatorBtn" class="text-gray-400 hover:text-gray-700">
+                    <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Modal Body - Calculator -->
+            <div class="space-y-6">
+                <!-- Product 1: Pyramid Heaters -->
+                <div class="flex justify-between items-center">
+                    <div>
+                        <label for="qty-pyramid" class="block text-lg font-semibold text-gray-700">Pyramid Heaters</label>
+                        <span class="text-sm text-gray-500">₹2,500 / unit</span>
+                    </div>
+                    <select id="qty-pyramid" class="calc-qty-select w-20 rounded-lg border-gray-300 shadow-sm focus:border-red-500 focus:ring-red-500">
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+                
+                <!-- Product 2: Fire Pit (Table Top) -->
+                <div class="flex justify-between items-center">
+                    <div>
+                        <label for="qty-firepit" class="block text-lg font-semibold text-gray-700">Fire Pit (Table Top)</label>
+                        <span class="text-sm text-gray-500">₹2,500 / unit</span>
+                    </div>
+                    <select id="qty-firepit" class="calc-qty-select w-20 rounded-lg border-gray-300 shadow-sm focus:border-red-500 focus:ring-red-500">
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+                
+                <!-- Product 3: Patio Heaters -->
+                <div class="flex justify-between items-center">
+                    <div>
+                        <label for="qty-patio" class="block text-lg font-semibold text-gray-700">Patio Heaters</label>
+                        <span class="text-sm text-gray-500">₹1,800 / unit</span>
+                    </div>
+                    <select id="qty-patio" class="calc-qty-select w-20 rounded-lg border-gray-300 shadow-sm focus:border-red-500 focus:ring-red-500">
+                        <option value="0">0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+                
+                <!-- Total -->
+                <div class="border-t border-gray-200 pt-6 mt-6">
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-gray-900">Total Price:</span>
+                        <span id="totalPriceDisplay" class="text-3xl font-bold font-poppins text-red-600">₹0</span>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2">*This is an estimate for small quantities. Prices include fuel, transport & operator. Bulk pricing is available on product cards.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        // Mobile Menu Toggle
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        if (menuButton && mobileMenu) { // Added checks to prevent errors
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Close mobile menu when a link is clicked
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        }
+
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Contact Form Submission (REMOVED)
+        
+        // Fix for date input placeholder text (REMOVED)
+
+        
+        // Fade-in on Scroll Observer
+        const fadeElems = document.querySelectorAll('.scroll-fade');
+        const observerOptions = {
+            root: null, // observes intersections relative to the viewport
+            rootMargin: '0px',
+            threshold: 0.1 // 10% of the element must be visible
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    // Optional: unobserve after it's visible so it doesn't re-animate
+                    // observer.unobserve(entry.target); 
+                }
+            });
+        }, observerOptions);
+
+        fadeElems.forEach(elem => {
+            observer.observe(elem);
+        });
+
+        // --- Price Calculator Modal ---
+        const openBtn = document.getElementById('openCalculatorBtn');
+        const closeBtn = document.getElementById('closeCalculatorBtn');
+        const modal = document.getElementById('priceCalculatorModal');
+        const modalBg = modal; // The background is the modal itself
+
+        const qtyPyramid = document.getElementById('qty-pyramid');
+        const qtyFirepit = document.getElementById('qty-firepit');
+        const qtyPatio = document.getElementById('qty-patio');
+        const totalPriceDisplay = document.getElementById('totalPriceDisplay');
+        
+        const pricePyramid = 2500;
+        const priceFirepit = 2500;
+        const pricePatio = 1800;
+
+        function calculateTotal() {
+            try {
+                const qtyP = parseInt(qtyPyramid.value) || 0;
+                const qtyF = parseInt(qtyFirepit.value) || 0;
+                const qtyPa = parseInt(qtyPatio.value) || 0;
+
+                const total = (qtyP * pricePyramid) + (qtyF * priceFirepit) + (qtyPa * pricePatio);
+                
+                // Format as Indian Rupees
+                totalPriceDisplay.textContent = `₹${total.toLocaleString('en-IN')}`;
+            } catch (e) {
+                console.error("Error calculating price:", e);
+                totalPriceDisplay.textContent = "Error";
+            }
+        }
+
+        // Event Listeners
+        if (openBtn && modal && closeBtn) {
+            openBtn.addEventListener('click', () => {
+                modal.classList.remove('hidden');
+                calculateTotal(); // Calculate on open, in case of old values
+            });
+
+            closeBtn.addEventListener('click', () => {
+                modal.classList.add('hidden');
+            });
+
+            // Close modal if clicking on the background overlay
+            modalBg.addEventListener('click', (e) => {
+                if (e.target === modalBg) {
+                    modal.classList.add('hidden');
+                }
+            });
+
+            // Recalculate on any quantity change
+            const selects = document.querySelectorAll('.calc-qty-select');
+            selects.forEach(select => {
+                select.addEventListener('change', calculateTotal);
+            });
+        }
+    </script>
+</body>
+</html>
